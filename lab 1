@@ -1,0 +1,17 @@
+name = input("Please enter your name: ")
+age = input("Please enter your age: ")
+print(f"\nHello, {name}. You are {age} years old.\n")
+
+num1 = float(input("Please enter the first number: "))
+num2 = float(input("Please enter the second number: "))
+sum = num1 + num2
+difference = num1 - num2
+product = num1 * num2
+
+print(f"Sum = {sum}")
+print(f"Difference = {difference}")
+print(f"Product = {product}\n")
+
+C = float(input("Please enter temperature in celsius: "))
+f = (C * 9 / 5) + 32
+print(f"\n{C}°c is equal to {f}°f")
